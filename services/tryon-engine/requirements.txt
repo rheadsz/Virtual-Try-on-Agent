@@ -1,0 +1,4 @@
+#list of python packages
+fastapi #to create the web app
+uvicorn #to run the app locally
+python-multipart #to support file uploads
